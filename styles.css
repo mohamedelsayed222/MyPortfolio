@@ -1,0 +1,206 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+/* Light theme   */
+/* :root {
+  --color-primary: #2563eb;
+  --color-accent: #f59e0b;
+  --color-bg: #f9fafb;
+  --color-surface: #ffffff;
+
+  --color-text-primary: #111827;
+  --color-text-secondary: #6b7280;
+  --color-border: #e5e7eb;
+
+  --color-success: #10b981;
+  --color-error: #ef4444;
+} */
+
+/* dark Theme  */
+:root {
+  --color-primary: #053d3fda;
+  --color-accent: #ffb400;
+  --color-bg: #0e0e10;
+  --color-surface: #1a1a1d;
+  --color-primary--btn: #2563eb;
+  --color-text-primary: #eeeeee;
+  --color-text-secondary: #bdbdbd;
+
+  --color-success: #4eca64;
+  --color-error: #e84545;
+}
+
+
+/* default styles */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif , Arial;
+    scroll-behavior: smooth;
+  }
+  body {
+    background: var(--color-bg);
+    color: var(--color-text-primary);
+    height: 22000px;
+    
+  }
+  
+  ul li{
+    list-style-type: none;
+    display: inline-block;
+  }
+  a{
+    text-decoration: none;
+  }
+  
+  section{
+    padding: 200px 100px ;
+  }
+  
+
+/* Header Style  */
+header{
+    background-color: var(--color-bg);
+    height: 100vh;
+    margin-bottom:-30px ;
+  }
+header nav{
+    background-color:var(--color-primary) ;
+    position: fixed;
+    width: 100%;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 100px;
+  }
+  .logo{
+    font-size: 1.5em;
+    font-weight: bold;
+    /* font-family:  Georgia, 'Times New Roman', Times, serif; */
+    text-transform: capitalize;
+  }
+  .logo span{
+    color:#040914;
+    /* font-weight: bold; */
+    font-style: italic;
+  }
+  nav a {
+    color: var(--color-text-primary);
+
+  }
+  .nav-tabs a{
+    color: var(--color-text-primary);
+    padding-left:10px ;
+    margin: 0 10px;
+  }
+.nav-tabs a:hover {
+  color: var(--color-accent);
+  }
+
+
+/*  Main style  */
+.main{
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background: url("./images/Mo2.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  }
+main {
+font-size: 1.3rem;
+  }
+main button{
+  border-radius: 20px;
+  background-color: var(--color-primary--btn);
+  padding: 10px 30px;
+  margin: 15px 0;
+  border:  none ;
+  display: inline-block;
+  margin: 20px 0;
+  transition: 0.5s ease;
+  }
+main button:hover{
+  background-color: #ffb400;
+  transform: scale(1.1);
+  }
+main button a{
+  color: var(--color-text-primary);
+  font-weight: bold;
+  }
+main h5 ,main h2 , main p{
+  margin: 5px 0;
+  }
+main ul li{
+  margin-right:15px ;
+  font-size: 1.3em;
+  } 
+main h2{
+  color: #507ddf;
+  font-size: 1.7em;
+  }
+main ul a{
+  width: 45px;
+  height: 45px;
+  display: inline-block;
+  text-align: center;
+  padding: 5px;
+  transition: 0.5s ease;
+  border-radius: 50%;
+  }
+main ul a:hover{
+  background-color: #ffb400;
+  }
+
+  /* Section Services */
+  
+.title{
+      display: flex;
+      justify-content: center;
+      color:#507ddf;
+      font-size: 2.2em;
+      font-weight: bolder;
+      margin-bottom: 30px;
+    }
+.content{
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+.content .card{
+  width: 21.25em;
+  background-color: var(--color-primary);
+  color: #040914;
+  box-shadow:  0 5px 25px #bdbdbd;
+  margin: 15px;
+  padding: 25px 15px;
+  border-radius: 15px;
+  transition: 0.7s ease ;
+}
+.card:hover{
+transform: scale(1.1);
+}
+.icon{
+  color: #2563eb;
+  text-align: center;
+  font-size: 8em;
+}
+
+.info h4{
+  text-align: center;
+  font-size: 1.1em;
+  margin: 10px 0;
+  font-weight: bold;
+  color: #2563eb;
+}
+.info ul li {
+  display: list-item;
+  list-style-type: disc ;
+  list-style-position:inside ;
+  margin: 5px 0;
+  color: #eeeeee;
+
+}
